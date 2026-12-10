@@ -56,7 +56,8 @@ jobs:
             - name: Sign the built package
               working-directory: konjugate-helloworld
               env:
-                  HELLOWORLD_SIGNING_PRIVATE_KEY: ${{ secrets.HELLOWORLD_SIGNING_PRIVATE_KEY }}
+                  HELLOWORLD_SIGNING_ECDSA_P521_KEY: ${{ secrets.HELLOWORLD_SIGNING_ECDSA_P521_KEY }}
+                  HELLOWORLD_SIGNING_ML_DSA_87_KEY: ${{ secrets.HELLOWORLD_SIGNING_ML_DSA_87_KEY }}
               run: node scripts/signPackage.mjs
             - name: Verify the signature against the registry
               working-directory: konjugate-helloworld

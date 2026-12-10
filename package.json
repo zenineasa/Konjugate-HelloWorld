@@ -1,7 +1,7 @@
 {
   "name": "konjugate-helloworld",
-  "version": "1.0.2",
-  "minimumKonjugateVersion": "1.1.15",
+  "version": "1.0.3",
+  "minimumKonjugateVersion": "2.3.6",
   "private": true,
   "type": "module",
   "description": "A minimal Konjugate add-on template -- start here to learn how to author one.",
